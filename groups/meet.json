@@ -1,0 +1,20 @@
+{
+  "auto-subgroups": true,
+  "autokick": true,
+  "wildcard-user": {
+    "password": {
+      "type": "wildcard"
+    },
+    "permissions": "present"
+  },
+  "authKeys": [
+    {
+      "kty": "RSA",
+      "alg": "RS256",
+      "use": "sig",
+      "kid": "<Keycloak RS256 kid>",
+      "n": "<modulus>",
+      "e": "AQAB"
+    }
+  ]
+}
